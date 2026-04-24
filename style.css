@@ -1,0 +1,276 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --colorStand: #222;
+}
+body {
+  background-color: rgb(51, 51, 117);
+}
+.contaner {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  height: 62vh;
+}
+hr {
+  height: 3px;
+  border: 4px solid var(--colorStand);
+}
+.contaner .drow,
+.word {
+  width: 50%;
+  height: calc(100% - 60px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.contaner .drow {
+  position: relative;
+  margin: 30px auto;
+  padding: 50px;
+}
+
+.drow .qaeda {
+  position: absolute;
+  height: 4px;
+  width: 50px;
+  bottom: 50px;
+  background-color: var(--colorStand);
+  right: 50%;
+  transform: translateX(50%);
+  display: none;
+}
+.w1 .qaeda {
+  display: block;
+}
+.drow .stand {
+  position: absolute;
+  width: 4px;
+  height: calc(100% - 100px);
+  background-color: var(--colorStand);
+  right: 50%;
+  transform: translateX(50%);
+  display: none;
+}
+.w2 .stand {
+  display: block;
+}
+.drow .hang {
+  position: absolute;
+  width: 100px;
+  height: 4px;
+  background-color: var(--colorStand);
+  right: 50%;
+  transform: translateX(100%);
+  top: 80px;
+  display: none;
+}
+.w3 .hang {
+  display: block;
+}
+.drow .rope {
+  position: absolute;
+  width: 2px;
+  height: 80px;
+  background-color: var(--colorStand);
+  transform: translateX(100px);
+  top: 80px;
+  display: none;
+}
+.w4 .rope {
+  display: block;
+}
+.drow .the-man {
+  position: relative;
+  width: 150px;
+  top: 50px;
+  height: calc(100% - 120px);
+  left: 100px;
+}
+.drow .the-man .head {
+  position: absolute;
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  border: 4px solid var(--colorStand);
+  right: 50%;
+  top: 0;
+  transform: translateX(50%);
+  display: none;
+}
+.w5 .the-man .head {
+  display: block;
+}
+
+.drow .the-man .body {
+  position: absolute;
+  width: 4px;
+  height: 50%;
+  background-color: var(--colorStand);
+  right: 50%;
+  top: 50px;
+  transform: translateX(50%);
+  display: none;
+}
+
+.w6 .the-man .body {
+  display: block;
+}
+.drow .the-man .arms {
+  position: absolute;
+  display: flex;
+  top: 65px;
+  right: 50%;
+  transform: translateX(50%);
+  display: none;
+}
+.w7 .the-man .arms {
+  display: flex;
+}
+
+.drow .the-man .arms::before {
+  content: "";
+  position: relative;
+  display: block;
+  width: 4px;
+  height: 60px;
+  background-color: var(--colorStand);
+  transform: rotate(30deg);
+  right: 14px;
+}
+.drow .the-man .arms::after {
+  content: "";
+  position: relative;
+  display: block;
+  left: 14px;
+  width: 4px;
+  height: 60px;
+  background-color: var(--colorStand);
+  transform: rotate(-30deg);
+}
+
+.drow .the-man .legs {
+  position: absolute;
+  display: flex;
+  top: 144px;
+  right: 50%;
+  transform: translateX(50%);
+  display: none;
+}
+.w8 .the-man .legs {
+  display: flex;
+}
+.drow .the-man .legs::before {
+  content: "";
+  position: relative;
+  display: block;
+  width: 4px;
+  height: 60px;
+  background-color: var(--colorStand);
+  transform: rotate(30deg);
+  right: 14px;
+}
+.drow .the-man .legs::after {
+  content: "";
+  position: relative;
+  display: block;
+  left: 14px;
+  width: 4px;
+  height: 60px;
+  background-color: var(--colorStand);
+  transform: rotate(-30deg);
+}
+.chosen {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.letters {
+  max-width: 800px;
+  height: calc(35vh - 2rem);
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 50px;
+}
+.letters span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50px;
+  width: 50px;
+  background-color: rgba(0, 0, 0, 0.144);
+  color: white;
+  font-size: 35px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.5s;
+}
+.letters span:hover {
+  background-color: rgba(0, 0, 0, 0.534);
+}
+h2 {
+  text-align: center;
+  margin-top: 10px;
+  color: white;
+  height: 0vh;
+}
+h2 span {
+  color: red;
+}
+
+.word {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 20%;
+}
+.word span {
+  width: 30px;
+  height: 30px;
+  text-align: center;
+  font-size: 24px;
+  color: white;
+  border-bottom: 2px solid var(--colorStand);
+}
+.word .space {
+  width: 15px;
+  border-bottom: 2px solid white;
+  transform: translateY(-10px);
+}
+.clicked {
+  display: none !important;
+}
+.game-over {
+  position: absolute;
+  width: 80%;
+  height: 80vh;
+  right: 50%;
+  top: 50%;
+  transform: translate(50%, -50%);
+  background-color: var(--colorStand);
+  opacity: 0.9;
+  color: white;
+  font-size: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  border-radius: 20px;
+  flex-direction: column; 
+  display: none;
+}
+.game-over span {
+  color: rgb(51, 51, 117);
+  border: 2px solid black;
+  padding: 20px;
+  border-radius: 40px;
+}
